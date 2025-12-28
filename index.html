@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="player">
+      <audio
+        id="audio"
+        src="./ressources/music/Aurora.mp3"
+        type="audio/mpeg"
+      ></audio>
+
+      <img
+        src="./ressources/thumbs/Solar.png"
+        alt="Solar by Betical"
+        id="thumb"
+      />
+
+      <div class="container">
+        <div class="track-Info">
+          <p class="track-Title">Solar</p>
+          <span class="track-Artist">Betical</span>
+          <span class="track-Id">1/4</span>
+        </div>
+
+        <div class="progress">
+          <div class="bar"></div>
+        </div>
+        <div class="time-info">
+          <span class="current">00:00</span>
+          <span class="time_total">00:00</span>
+        </div>
+
+        <div class="transport">
+          <button type="button" id="shuffle">
+            <img src="./ressources/icons/shuffle-icon.svg" alt="" />
+          </button>
+          <button type="button" id="backward">
+            <img src="./ressources/icons/prev-icon.svg" alt="" />
+          </button>
+          <button type="button" id="play_and_pause">
+            <img src="./ressources/icons/play-icon.svg" alt="" />
+          </button>
+          <button type="button" id="forward">
+            <img src="./ressources/icons/next-icon.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
